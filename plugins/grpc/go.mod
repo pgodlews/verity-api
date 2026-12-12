@@ -6,7 +6,7 @@ toolchain go1.26.11
 
 require (
 	github.com/pgodlews/verity-api v0.0.0
-	google.golang.org/grpc v1.85.0
+	google.golang.org/grpc v1.85.1
 	google.golang.org/protobuf v1.36.12
 )
 
